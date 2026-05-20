@@ -1,8 +1,3 @@
-import streamlit as st
-
-st.title("🎈 card draw")
-st.write(
-
 from __future__ import annotations
 
 import random
